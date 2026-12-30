@@ -1,0 +1,22 @@
+[
+    {
+        "image": "images/photo1.jpg",
+        "title": "სათაური 1",
+        "description": "პირველი სლაიდის მოკლე აღწერა."
+    },
+    {
+        "image": "images/photo2.jpg",
+        "title": "სათაური 2",
+        "description": "მეორე სლაიდის მოკლე აღწერა."
+    },
+    {
+        "image": "images/photo3.jpg",
+        "title": "სათაური 3",
+        "description": "მესამე სლაიდის მოკლე აღწერა."
+    },
+    {
+        "image": "images/photo4.jpg",
+        "title": "სათაური 4",
+        "description": "მეოთხე სლაიდის მოკლე აღწერა."
+    }
+]
